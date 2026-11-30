@@ -5,6 +5,7 @@ to, the page that announced it. When a date moves, the move is logged.
 
 The design is in [ADR-001](Document/ADR-001-Slated-architecture.md). All 26 parts are written and
 tested offline with scripted model answers. The real model has run on one source so far.
+The site is at https://kevinm337.github.io/slated/. [How it compares](docs/comparison.md) with other timelines.
 
 ## Set up
 
@@ -31,6 +32,7 @@ Put `.venv/bin/python timeline_pipeline.py` before each command.
 | `review list`, `review approve 3`, `review reject 3` | Human review queue | no |
 | `evaluate`, `evaluate --drafts` | Precision and recall against the labels | yes |
 | `score-layers` | Scores every layer on small made-up cases | yes, web search |
+| `check-key` | Checks that the API key works (free) | yes |
 | `cost` | Tokens, dollars and time per run | no |
 | `serve` | Page, API, search and ask at http://127.0.0.1:8000 | ask only |
 | `ask "question"` | Answer with sources | yes |
@@ -109,7 +111,13 @@ source finder are scored only on searching; their fetch step has not been tried 
 
 [daily.yml](.github/workflows/daily.yml) runs the pipeline, commits the JSON copy of the database
 so the change log survives, publishes the page, and opens an issue on failure. Add the secret
-`ANTHROPIC_API_KEY` and set Pages to deploy from GitHub Actions. It has not been run.
+`ANTHROPIC_API_KEY` and set Pages to deploy from GitHub Actions. It also checks the key each day for free.
+It has run when started by hand; no scheduled run has happened yet.
+
+## Decisions
+
+The owner confirmed D9 (topic: announced tech milestones) and D12 (name: Slated, with Horizon Log planned for
+public launch after its name checks) on 2026-11-30. ADR-001 still calls them proposed.
 
 ## Known limits
 

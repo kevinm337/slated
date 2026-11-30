@@ -62,6 +62,31 @@ def with_llm(command, work):
     return code
 
 
+def check_key(args):
+    """Ask the API about the model. This costs nothing and shows the key works."""
+    import anthropic
+
+    if not has_key():
+        print("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add it there.")
+        return 1
+    try:
+        anthropic.Anthropic().models.retrieve(config.model())
+    except anthropic.AuthenticationError:
+        print("FAILED the API key was rejected")
+    except anthropic.PermissionDeniedError:
+        print(f"FAILED the API key is not allowed to use {config.model()}")
+    except anthropic.NotFoundError:
+        print(f"FAILED the API does not know the model {config.model()}")
+    except anthropic.APIStatusError as error:
+        print(f"FAILED API error {error.status_code}")
+    except anthropic.APIConnectionError:
+        print("FAILED could not reach the API")
+    else:
+        print(f"The key works and can see {config.model()}.")
+        return 0
+    return 1
+
+
 def run(args):
     def work(conn, llm, fetch):
         outcomes, failures = pipeline.run(conn, llm, Embedder(), config.load_sources(), fetch)
@@ -276,6 +301,7 @@ def main():
         return sub
 
     command("run", run, "read every enabled source (the default)")
+    command("check-key", check_key, "check that the API key works (free)")
     sub = command("review", review, "human review queue")
     sub.add_argument("decision", choices=["list", "approve", "reject"], nargs="?", default="list")
     sub.add_argument("id", type=int, nargs="?")
