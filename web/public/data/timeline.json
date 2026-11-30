@@ -1,0 +1,125 @@
+{
+ "generated_at": "2026-11-30T08:56:34+00:00",
+ "years": [
+  2026,
+  2027,
+  2028
+ ],
+ "events": [
+  {
+   "id": 1,
+   "event": "New prohibitions for AI systems generating non-consensual sexual deepfakes and child sexual abuse material start to apply; transitional deadline for Article 50(2) compliance for certain providers.",
+   "year": 2026,
+   "date": "02 Dec 2026",
+   "date_start": "2026-12-02",
+   "date_end": "2026-12-02",
+   "passed": false,
+   "commitment": "committed",
+   "company": "European Commission",
+   "product": "EU AI Act",
+   "sources": [
+    {
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+     "name": "EU AI Act implementation timeline",
+     "quote": "02 Dec 2026\nNew prohibitions + Article 50(2) transition apply **\nProhibitions, for AI systems generating non-consensual sexual deepfakes and child sexual abuse material, start to apply.",
+     "date": "02 Dec 2026",
+     "last_seen": "2026-11-30T08:03:33+00:00"
+    }
+   ],
+   "conflict": null,
+   "corroborated_by": null,
+   "changes": [],
+   "slip": null
+  },
+  {
+   "id": 2,
+   "event": "Member States should have at least one AI regulatory sandbox per country operational.",
+   "year": 2027,
+   "date": "02 Aug 2027",
+   "date_start": "2027-08-02",
+   "date_end": "2027-08-02",
+   "passed": false,
+   "commitment": "planned",
+   "company": "European Commission",
+   "product": "EU AI Act",
+   "sources": [
+    {
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+     "name": "EU AI Act implementation timeline",
+     "quote": "02 Aug 2027\nMember States should have at least one AI regulatory sandbox per country operational",
+     "date": "02 Aug 2027",
+     "last_seen": "2026-11-30T08:03:33+00:00"
+    }
+   ],
+   "conflict": null,
+   "corroborated_by": null,
+   "changes": [],
+   "slip": null
+  },
+  {
+   "id": 3,
+   "event": "Rules for high-risk AI systems in Annex III apply.",
+   "year": 2027,
+   "date": "02 Dec 2027",
+   "date_start": "2027-12-02",
+   "date_end": "2027-12-02",
+   "passed": false,
+   "commitment": "committed",
+   "company": "European Commission",
+   "product": "EU AI Act",
+   "sources": [
+    {
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+     "name": "EU AI Act implementation timeline",
+     "quote": "02 Dec 2027\nRules for high-risk AI systems in Annex III apply **",
+     "date": "02 Dec 2027",
+     "last_seen": "2026-11-30T08:03:33+00:00"
+    }
+   ],
+   "conflict": null,
+   "corroborated_by": null,
+   "changes": [],
+   "slip": null
+  },
+  {
+   "id": 4,
+   "event": "Rules for high-risk AI embedded in regulated products covered by Annex I apply.",
+   "year": 2028,
+   "date": "02 Aug 2028",
+   "date_start": "2028-08-02",
+   "date_end": "2028-08-02",
+   "passed": false,
+   "commitment": "committed",
+   "company": "European Commission",
+   "product": "EU AI Act",
+   "sources": [
+    {
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+     "name": "EU AI Act implementation timeline",
+     "quote": "02 Aug 2028\nRules for high-risk AI embedded in regulated products covered by Annex I apply **",
+     "date": "02 Aug 2028",
+     "last_seen": "2026-11-30T08:03:33+00:00"
+    }
+   ],
+   "conflict": null,
+   "corroborated_by": null,
+   "changes": [],
+   "slip": null
+  }
+ ],
+ "slip_predictor": {
+  "ready": false,
+  "have": {
+   "events": 0,
+   "slips": 0
+  },
+  "need": {
+   "events": 20,
+   "slips": 5
+  }
+ },
+ "digest": {
+  "week_ending": "2026-11-30",
+  "text": "No dates moved this week."
+ }
+}

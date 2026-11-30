@@ -1,0 +1,8 @@
+:root {
+  color-scheme: light dark;
+  --serif: Charter, "Bitstream Charter", "Iowan Old Style", Georgia, serif;
+  --paper: light-dark(#fbfbf9, #16181b); --ink: light-dark(#17191c, #eceae4);
+  --soft: light-dark(#5a6068, #a3a8ae); --line: light-dark(#d5d6d2, #3a3e44);
+  --moved: light-dark(#b3400f, #ff9c66); --firm: light-dark(#1d6b43, #7fd0a3); --link: light-dark(#1f4fa3, #93b8ff);
+}
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.5 system-ui, sans-serif; }

@@ -1,0 +1,42 @@
+[
+  {
+    "page_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "as_of": "2026-11-29",
+    "event": "New prohibitions and the Article 50(2) transition apply",
+    "year": 2026,
+    "month": 12,
+    "day": 2,
+    "quote": "02 Dec 2026\nNew prohibitions + Article 50(2) transition apply **",
+    "approved": true
+  },
+  {
+    "page_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "as_of": "2026-11-29",
+    "event": "Member States should have at least one AI regulatory sandbox per country operational",
+    "year": 2027,
+    "month": 8,
+    "day": 2,
+    "quote": "02 Aug 2027\nMember States should have at least one AI regulatory sandbox per country operational",
+    "approved": true
+  },
+  {
+    "page_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "as_of": "2026-11-29",
+    "event": "Rules for high-risk AI systems in Annex III apply",
+    "year": 2027,
+    "month": 12,
+    "day": 2,
+    "quote": "02 Dec 2027\nRules for high-risk AI systems in Annex III apply **",
+    "approved": true
+  },
+  {
+    "page_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "as_of": "2026-11-29",
+    "event": "Rules for high-risk AI embedded in regulated products covered by Annex I apply",
+    "year": 2028,
+    "month": 8,
+    "day": 2,
+    "quote": "02 Aug 2028\nRules for high-risk AI embedded in regulated products covered by Annex I apply **",
+    "approved": true
+  }
+]

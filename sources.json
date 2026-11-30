@@ -1,0 +1,42 @@
+[
+  {
+    "name": "EU AI Act implementation timeline",
+    "kind": "law",
+    "enabled": true,
+    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+    "note": "robots.txt allows it. Copyright notice permits reuse with credit (seen in search results).",
+    "publisher": "European Commission"
+  },
+  {
+    "name": "NVIDIA newsroom",
+    "kind": "chips",
+    "enabled": false,
+    "url": "https://nvidianews.nvidia.com",
+    "note": "robots.txt allows it, but NVIDIA's terms reportedly prohibit scraping. No future product dates on this page on 2026-11-30.",
+    "publisher": "NVIDIA"
+  },
+  {
+    "name": "Intel newsroom",
+    "kind": "chips",
+    "enabled": false,
+    "url": "https://newsroom.intel.com",
+    "note": "Redirects to www.intel.com; robots.txt there allows it. Terms (4.1.14, read 2026-11-30) bar automated searches and web scraping without written permission. No future dates on this page on 2026-11-30.",
+    "publisher": "Intel"
+  },
+  {
+    "name": "Microsoft 365 roadmap",
+    "kind": "software",
+    "enabled": false,
+    "url": "https://www.microsoft.com/en-us/microsoft-365/roadmap",
+    "note": "robots.txt allows it. The scraping clause found in the terms (searched 2026-11-30) covers AI services. Roadmap items load with JavaScript, so the fetcher sees none.",
+    "publisher": "Microsoft"
+  },
+  {
+    "name": "Rivian newsroom",
+    "kind": "ev",
+    "enabled": false,
+    "url": "https://rivian.com/newsroom",
+    "note": "EV maker confirmed by the owner. robots.txt allows it. Terms (searched 2026-11-30) bar automated access to 'the Services'; whether that covers the newsroom was not settled. No future dates on this page on 2026-11-30.",
+    "publisher": "Rivian"
+  }
+]

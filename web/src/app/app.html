@@ -1,0 +1,93 @@
+<header>
+  <h1>Slated</h1>
+  <p>What is officially scheduled, quoted from the page that announced it.</p>
+</header>
+
+<main>
+  @if (failed()) {
+    <p class="notice">The timeline data could not be loaded.</p>
+  } @else if (data(); as d) {
+    @if (!d.events.length) {
+      <p class="notice">Nothing is stored yet. Events appear here after the first run.</p>
+    } @else {
+      <nav aria-label="Year">
+        @for (y of d.years; track y) {
+          <button type="button" [attr.aria-pressed]="y === year()" (click)="year.set(y)">
+            {{ y }} <small>{{ count(y) }}</small>
+          </button>
+        }
+      </nav>
+      <div class="tools">
+        <input #box type="search" placeholder="Filter this year" aria-label="Filter this year" (input)="filter.set(box.value)">
+        <label><input #moved type="checkbox" (change)="movedOnly.set(moved.checked)"> Moved dates only</label>
+      </div>
+
+      <ol class="events">
+        @for (e of shown(); track e.id) {
+          <li [class.passed]="e.passed">
+            <div class="when">
+              @for (c of e.changes; track $index) { <s>{{ c.from }}</s> }
+              <time [attr.datetime]="e.date_start">{{ e.date }}</time>
+              @if (e.passed) { <small>passed</small> }
+            </div>
+            <div class="what">
+              <h2>{{ e.event }}</h2>
+              <p class="meta">
+                @if (e.company) { <span>{{ e.company }}</span> }
+                @if (e.product) { <span>{{ e.product }}</span> }
+                <span class="level {{ e.commitment }}">{{ e.commitment }}</span>
+                @if (e.slip; as s) { <span>{{ percent(s.odds) }}% odds of slipping ({{ s.slips }} of {{ s.events }} so far)</span> }
+              </p>
+              @for (s of e.sources; track s.url) {
+                <blockquote>{{ s.quote }}<a [href]="s.url" target="_blank" rel="noopener">{{ s.name }}</a></blockquote>
+              }
+              @if (e.conflict) { <p class="note">Sources disagree on the date. {{ e.conflict }}</p> }
+              @if (e.corroborated_by; as k) {
+                <p class="note">Also stated by <a [href]="k.url" target="_blank" rel="noopener">{{ host(k.url) }}</a>.</p>
+              }
+              @if (e.changes.length) {
+                <details>
+                  <summary>Date history</summary>
+                  @for (c of e.changes; track $index) {
+                    <p>{{ c.at.slice(0, 10) }}: {{ c.from }} to {{ c.to }}, moved {{ c.later ? 'later' : 'earlier' }}.<br>
+                      Before: “{{ c.old_quote }}”<br>After: “{{ c.new_quote }}”</p>
+                  }
+                </details>
+              }
+            </div>
+          </li>
+        } @empty { <li class="notice">No events match.</li> }
+      </ol>
+    }
+
+    @if (canAsk()) {
+      <section>
+        <h2>Ask</h2>
+        <form (submit)="$event.preventDefault(); ask(q.value)">
+          <input #q aria-label="Question" maxlength="500" placeholder="When do the high-risk rules apply?">
+          <button type="submit" [disabled]="asking()">{{ asking() ? 'Asking' : 'Ask' }}</button>
+        </form>
+        <div aria-live="polite">
+          @if (askError()) { <p class="notice">{{ askError() }}</p> }
+          @if (claims(); as list) {
+            @for (c of list; track $index) {
+              <p>{{ c.text }}
+                @for (s of c.events; track s.id) { <a [href]="s.url" target="_blank" rel="noopener" [title]="s.quote">[{{ host(s.url) }}]</a> }
+              </p>
+            } @empty { <p>The stored events do not answer that.</p> }
+          }
+        </div>
+      </section>
+    }
+    @if (d.digest; as g) {
+      <section><h2>Week ending {{ g.week_ending }}</h2><p class="digest">{{ g.text }}</p></section>
+    }
+    <footer>
+      Updated {{ d.generated_at.slice(0, 10) }}.
+      @if (!d.slip_predictor.ready && d.slip_predictor.have && d.slip_predictor.need) {
+        Slip odds appear after {{ d.slip_predictor.need.events }} watched events and {{ d.slip_predictor.need.slips }} slips;
+        so far {{ d.slip_predictor.have.events }} and {{ d.slip_predictor.have.slips }}.
+      }
+    </footer>
+  } @else { <p class="notice">Loading</p> }
+</main>
