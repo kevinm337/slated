@@ -18,7 +18,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-11-30T08:03:33+00:00"
+   "last_seen": "2026-12-02T02:47:18+00:00"
   },
   {
    "id": 2,
@@ -38,7 +38,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-11-30T08:03:33+00:00"
+   "last_seen": "2026-12-02T02:47:18+00:00"
   },
   {
    "id": 3,
@@ -58,7 +58,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-11-30T08:03:33+00:00"
+   "last_seen": "2026-12-02T02:47:18+00:00"
   },
   {
    "id": 4,
@@ -78,7 +78,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-11-30T08:03:33+00:00"
+   "last_seen": "2026-12-02T02:47:18+00:00"
   }
  ],
  "changes": [],
@@ -88,8 +88,8 @@
  "page_state": [
   {
    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
-   "fingerprint": "7b6fbad0e294b2fe95f998cbc96d894950cf6b5f47b607236e17a8c7e97b0853",
-   "last_fetch": "2026-11-30",
+   "fingerprint": "c607cc7190f97c4f9201e76d5a620bf11d0bd4f9f93716b4b9667d03ccb61726",
+   "last_fetch": "2026-12-02",
    "allowed_fingerprint": null
   }
  ],
@@ -368,6 +368,13 @@
    "command": "digest",
    "at": "2026-11-30T13:24:24+00:00",
    "seconds": 1.415,
+   "ok": 1
+  },
+  {
+   "id": 37,
+   "command": "run",
+   "at": "2026-12-02T02:46:59+00:00",
+   "seconds": 19.661,
    "ok": 1
   }
  ],
@@ -2266,6 +2273,78 @@
    "searches": 0,
    "cost_usd": 0.0004875,
    "seconds": 2.144,
+   "error": null
+  },
+  {
+   "id": 159,
+   "run_id": 37,
+   "part": "injection_guard",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1719,
+   "tokens_out": 34,
+   "searches": 0,
+   "cost_usd": 0.0001889,
+   "seconds": 1.917,
+   "error": null
+  },
+  {
+   "id": 160,
+   "run_id": 37,
+   "part": "page_classifier",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1672,
+   "tokens_out": 179,
+   "searches": 0,
+   "cost_usd": 0.00025670000000000006,
+   "seconds": 2.695,
+   "error": null
+  },
+  {
+   "id": 161,
+   "run_id": 37,
+   "part": "extractor",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 2327,
+   "tokens_out": 625,
+   "searches": 0,
+   "cost_usd": 0.0005452,
+   "seconds": 3.758,
+   "error": null
+  },
+  {
+   "id": 162,
+   "run_id": 37,
+   "part": "commitment_scorer",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1049,
+   "tokens_out": 236,
+   "searches": 0,
+   "cost_usd": 0.0002229,
+   "seconds": 2.478,
+   "error": null
+  },
+  {
+   "id": 163,
+   "run_id": 37,
+   "part": "judge",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 890,
+   "tokens_out": 169,
+   "searches": 0,
+   "cost_usd": 0.0001735,
+   "seconds": 2.318,
+   "error": null
+  },
+  {
+   "id": 164,
+   "run_id": 37,
+   "part": "judge",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1131,
+   "tokens_out": 167,
+   "searches": 0,
+   "cost_usd": 0.00019660000000000004,
+   "seconds": 2.993,
    "error": null
   }
  ]
