@@ -38,7 +38,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-03T07:35:45+00:00"
+   "last_seen": "2026-12-04T14:56:53+00:00"
   },
   {
    "id": 3,
@@ -58,7 +58,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-03T07:35:45+00:00"
+   "last_seen": "2026-12-04T14:56:53+00:00"
   },
   {
    "id": 4,
@@ -78,7 +78,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-03T07:35:45+00:00"
+   "last_seen": "2026-12-04T14:56:53+00:00"
   }
  ],
  "changes": [],
@@ -89,7 +89,7 @@
   {
    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
    "fingerprint": "c607cc7190f97c4f9201e76d5a620bf11d0bd4f9f93716b4b9667d03ccb61726",
-   "last_fetch": "2026-12-03",
+   "last_fetch": "2026-12-04",
    "allowed_fingerprint": null
   }
  ],
@@ -382,6 +382,13 @@
    "command": "run",
    "at": "2026-12-03T07:35:43+00:00",
    "seconds": 3.311,
+   "ok": 1
+  },
+  {
+   "id": 39,
+   "command": "run",
+   "at": "2026-12-04T14:56:50+00:00",
+   "seconds": 3.534,
    "ok": 1
   }
  ],
