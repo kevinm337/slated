@@ -38,7 +38,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-16T02:25:23+00:00"
+   "last_seen": "2026-12-17T13:16:39+00:00"
   },
   {
    "id": 3,
@@ -58,7 +58,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-16T02:25:23+00:00"
+   "last_seen": "2026-12-17T13:16:39+00:00"
   },
   {
    "id": 4,
@@ -78,7 +78,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-16T02:25:23+00:00"
+   "last_seen": "2026-12-17T13:16:39+00:00"
   }
  ],
  "changes": [],
@@ -100,6 +100,15 @@
    "quote": "02 Dec 2026\nNew prohibitions + Article 50(2) transition apply **\nProhibitions, for AI systems generating non-consensual sexual deepfakes and child sexual abuse material, start to apply.\nTransitional deadline for certain providers of AI systems, including GPAI systems, generating synthetic content, that were already placed on the market before 02 Aug 2026, to comply with Article 50(2).",
    "reason": "date has already passed",
    "at": "2026-12-16T02:25:23+00:00"
+  },
+  {
+   "id": 3,
+   "source_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+   "event": "New prohibitions for AI systems generating non-consensual sexual deepfakes and CSAM start to apply; transitional deadline for Article 50(2) compliance for certain providers.",
+   "date_text": "02 Dec 2026",
+   "quote": "02 Dec 2026\nNew prohibitions + Article 50(2) transition apply **\nProhibitions, for AI systems generating non-consensual sexual deepfakes and child sexual abuse material, start to apply.\nTransitional deadline for certain providers of AI systems, including GPAI systems, generating synthetic content, that were already placed on the market before 02 Aug 2026, to comply with Article 50(2).",
+   "reason": "date has already passed",
+   "at": "2026-12-17T13:16:39+00:00"
   }
  ],
  "skips": [],
@@ -107,8 +116,8 @@
  "page_state": [
   {
    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
-   "fingerprint": "c607cc7190f97c4f9201e76d5a620bf11d0bd4f9f93716b4b9667d03ccb61726",
-   "last_fetch": "2026-12-16",
+   "fingerprint": "91a608e22beba1983d85b81f830f1053fabd6c105b37f694698af9b89cb85bcb",
+   "last_fetch": "2026-12-17",
    "allowed_fingerprint": null
   }
  ],
@@ -503,6 +512,13 @@
    "command": "run",
    "at": "2026-12-16T17:20:15+00:00",
    "seconds": 2.547,
+   "ok": 1
+  },
+  {
+   "id": 53,
+   "command": "run",
+   "at": "2026-12-17T13:16:25+00:00",
+   "seconds": 15.968,
    "ok": 1
   }
  ],
@@ -2569,6 +2585,54 @@
    "searches": 0,
    "cost_usd": 0.0002229,
    "seconds": 2.093,
+   "error": null
+  },
+  {
+   "id": 173,
+   "run_id": 53,
+   "part": "injection_guard",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1748,
+   "tokens_out": 34,
+   "searches": 0,
+   "cost_usd": 0.0001918,
+   "seconds": 1.712,
+   "error": null
+  },
+  {
+   "id": 174,
+   "run_id": 53,
+   "part": "page_classifier",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1701,
+   "tokens_out": 171,
+   "searches": 0,
+   "cost_usd": 0.00025560000000000003,
+   "seconds": 2.995,
+   "error": null
+  },
+  {
+   "id": 175,
+   "run_id": 53,
+   "part": "extractor",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 2356,
+   "tokens_out": 623,
+   "searches": 0,
+   "cost_usd": 0.0005471,
+   "seconds": 4.214,
+   "error": null
+  },
+  {
+   "id": 176,
+   "run_id": 53,
+   "part": "commitment_scorer",
+   "model": "claude-haiku-5-5",
+   "tokens_in": 1049,
+   "tokens_out": 236,
+   "searches": 0,
+   "cost_usd": 0.0002229,
+   "seconds": 2.511,
    "error": null
   }
  ]
