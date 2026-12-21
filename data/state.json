@@ -38,7 +38,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-20T12:27:35+00:00"
+   "last_seen": "2026-12-21T15:35:06+00:00"
   },
   {
    "id": 3,
@@ -58,7 +58,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-20T12:27:35+00:00"
+   "last_seen": "2026-12-21T15:35:06+00:00"
   },
   {
    "id": 4,
@@ -78,7 +78,7 @@
    "linked": 1,
    "cluster_id": null,
    "first_seen": "2026-11-30T08:03:33+00:00",
-   "last_seen": "2026-12-20T12:27:35+00:00"
+   "last_seen": "2026-12-21T15:35:06+00:00"
   }
  ],
  "changes": [],
@@ -135,7 +135,7 @@
   {
    "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
    "fingerprint": "b9d7a6f47ed1f20d956522ba3d06da1404ce42c5d7b9533aca6373ec6671e12c",
-   "last_fetch": "2026-12-20",
+   "last_fetch": "2026-12-21",
    "allowed_fingerprint": null
   }
  ],
@@ -164,6 +164,10 @@
   },
   {
    "week_ending": "2026-12-07",
+   "text": "No dates moved this week."
+  },
+  {
+   "week_ending": "2026-12-21",
    "text": "No dates moved this week."
   }
  ],
@@ -558,6 +562,20 @@
    "command": "run",
    "at": "2026-12-20T12:27:33+00:00",
    "seconds": 2.737,
+   "ok": 1
+  },
+  {
+   "id": 57,
+   "command": "run",
+   "at": "2026-12-21T15:35:04+00:00",
+   "seconds": 3.913,
+   "ok": 1
+  },
+  {
+   "id": 58,
+   "command": "digest",
+   "at": "2026-12-21T15:35:09+00:00",
+   "seconds": 1.427,
    "ok": 1
   }
  ],
